@@ -21,17 +21,9 @@
 	],
 	"author": "WybeBosch",
 	"license": "UNLICENSED",
-	"packageManager": "pnpm@10.30.3",
+	"packageManager": "pnpm@12.21.0",
 	"engines": {
 		"node": ">=22.12 <23"
-	},
-	"pnpm": {
-		"peerDependencyRules": {
-			"allowedVersions": {
-				"eslint-plugin-import>eslint": "10",
-				"stylelint-order>stylelint": "17"
-			}
-		}
 	},
 	"scripts": {
 		"dev": "vite",

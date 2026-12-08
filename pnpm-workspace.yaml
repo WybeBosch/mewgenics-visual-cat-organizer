@@ -1,3 +1,9 @@
-onlyBuiltDependencies:
-  - "@swc/core"
-  - esbuild
+allowBuilds:
+  '@swc/core': true
+  esbuild: true
+  unrs-resolver: false
+
+peerDependencyRules:
+  allowedVersions:
+    eslint-plugin-import>eslint: '10'
+    stylelint-order>stylelint: '17'
